@@ -1,0 +1,144 @@
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_3bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_3bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_4bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_4bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p2_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p2_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_3bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_3bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_3bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_3bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p1_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p1_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_2bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_2bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_4bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_4bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_3bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_3bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_1bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_1bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_3bit_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_3bit_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S2_3proc_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S2_3proc_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S3_3proc_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S3_3proc_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym1_3proc_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym1_3proc_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym2_3proc_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym2_3proc_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym1_5proc_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym1_5proc_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym2_5proc_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym2_5proc_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/mutation_testing_mutation_testing_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/mutation_testing_mutation_testing_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_correct_NI_formula_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_correct_NI_formula_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_incorrect_NI_formula_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_incorrect_NI_formula_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_correct_NRP_formula_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_correct_NRP_formula_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_incorrect_NRP_formula_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_incorrect_NRP_formula_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/snark1_M1_concurrent_snark1_M2_sequential_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/snark1_M1_concurrent_snark1_M2_sequential_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_100_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_100_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_1600_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_1600_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_3600_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_3600_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_400_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_400_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_100_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_100_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_1600_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_1600_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_3600_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_3600_B.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_400_A.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_400_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_1bit_B.hoa;0;states: 15;;0.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_1bit_A.hoa;0;states: 15;;0.07
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_3bit_B.hoa;0;states: 15;;0.12
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_4bit_B.hoa;0;states: 15;;0.15
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p2_1bit_B.hoa;0;states: 28;;0.07
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p2_1bit_A.hoa;0;states: 28;;0.26
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_1bit_B.hoa;0;states: 15;;0.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_1bit_A.hoa;0;states: 15;;0.13
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_3bit_B.hoa;0;states: 15;;0.08
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_1bit_A.hoa;0;states: 18;;0.2
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_1bit_B.hoa;0;states: 18;;0.09
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_3bit_A.hoa;0;states: 15;;1.22
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_3bit_B.hoa;0;states: 18;;0.11
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p1_1bit_A.hoa;0;states: 5;;0.05
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p1_1bit_B.hoa;0;states: 5;;0.05
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_1bit_A.hoa;0;states: 10;;0.09
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_1bit_B.hoa;0;states: 10;;0.11
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_2bit_A.hoa;0;states: 10;;0.25
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_2bit_B.hoa;0;states: 10;;0.09
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p4_3bit_A.hoa;0;states: 18;;3.33
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_4bit_B.hoa;0;states: 10;;0.14
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_1bit_A.hoa;0;states: 15;;0.13
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p3_3bit_A.hoa;0;states: 15;;4.23
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_1bit_B.hoa;0;states: 15;;0.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_3bit_B.hoa;0;states: 15;;0.14
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_1bit_A.hoa;0;states: 14;;0.12
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_1bit_B.hoa;0;states: 14;;0.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p3_3bit_A.hoa;0;states: 15;;11.08
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_3bit_B.hoa;0;states: 14;;0.13
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_concur_p1_4bit_A.hoa;0;states: 15;;17.17
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p4_3bit_A.hoa;0;states: 14;;14.26
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/gni/gni_lmcs_p2_4bit_A.hoa;0;states: 10;;20.41
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S2_3proc_A.hoa;0;states: 99;;14.24
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S2_3proc_B.hoa;0;states: 192;;31.79
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym1_3proc_B.hoa;0;states: 2;;0.05
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S3_3proc_A.hoa;0;states: 99;;59.21
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym2_3proc_B.hoa;0;states: 1;;0.05
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_S3_3proc_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym1_3proc_A.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_3procs_bakery_formula_sym2_3proc_A.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym1_5proc_A.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/mutation_testing_mutation_testing_A.hoa;0;states: 9;;27.31
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym1_5proc_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym2_5proc_A.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/bakery_5procs_bakery_formula_sym2_5proc_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_correct_NI_formula_A.hoa;0;states: 62;;35.02
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/mutation_testing_mutation_testing_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_correct_NRP_formula_A.hoa;0;states: 15;;13.82
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_correct_NRP_formula_B.hoa;0;states: 8;;8.54
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_incorrect_NRP_formula_A.hoa;0;states: 14;;13.54
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_correct_NI_formula_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_incorrect_NI_formula_A.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NI_incorrect_NI_formula_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_100_A.hoa;0;states: 911;;8.19
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/NRP_incorrect_NRP_formula_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/snark1_M1_concurrent_snark1_M2_sequential_A.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/nusmv/snark1_M1_concurrent_snark1_M2_sequential_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_1600_A.hoa;0;states: 3433;;33.41
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_100_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_400_A.hoa;0;states: 1713;;15.45
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_3600_A.hoa;0;states: 5641;;46.26
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_100_A.hoa;0;states: 17;;0.37
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_1600_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_1600_A.hoa;0;states: 17;;1.58
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_100_B.hoa;0;states: 17;;69.46
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_3600_A.hoa;0;states: 17;;1.95
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_3600_B.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_400_A.hoa;0;states: 17;;0.67
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_robustness_400_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_1600_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_3600_B.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/autohyper/planning/planning_robotic_sp_400_B.hoa
