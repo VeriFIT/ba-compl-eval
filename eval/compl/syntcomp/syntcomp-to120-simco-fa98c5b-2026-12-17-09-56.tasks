@@ -1,0 +1,418 @@
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/001_full_arbiter_log__parametric__full_arbiter_enc.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/002_simple_arbiter__parametric__simple_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/003_gui_glue_code_synthesis__01.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/004_gui_glue_code_synthesis__05.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/005_gui_glue_code_synthesis__03.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/006_gui_glue_code_synthesis__06.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/007_gui_glue_code_synthesis__02.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/008_gui_glue_code_synthesis__07.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/009_amba__amba__parametric__amba_case_study_unreal.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/010_amba__amba__parametric__amba_case_study.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/011_amba__amba_decomposed__parametric__amba_decomposed_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/012_amba__amba_decomposed__amba_decomposed_tburst4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/013_collector__parametric__collector_v2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/014_collector__parametric__collector_v3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/015_prioritized_arbiter_unreal__parametric__prioritized_arbiter_unreal1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/016_prioritized_arbiter_unreal__parametric__prioritized_arbiter_unreal2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/017_lift__parametric__lift_gr1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/018_lift__parametric__lift_unary_enc.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/019_lift__parametric__lift.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/020_lift__parametric__lift_gr1-.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/021_tsl_paper__EscalatorSmart.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/022_tsl_paper__Sensor.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/023_tsl_paper__SliderScored.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/024_tsl_paper__SliderDefault.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/025_tsl_paper__SliderDelayed.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/026_round_robin_arbiter_unreal__parametric__round_robin_arbiter_unreal2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/027_round_robin_arbiter_unreal__parametric__round_robin_arbiter_unreal1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/028_generalized_buffer__parametric__generalized_buffer.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/029_lily__lilydemo16.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/030_lily__lilydemo17.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/031_lily__lilydemo20.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/032_lily__lilydemo22.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/033_lily__lilydemo18.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/034_lily__lilydemo19.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/035_lily__lilydemo09.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/036_lily__lilydemo14.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/037_lily__lilydemo15.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/038_prioritized_arbiter__parametric__prioritized_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/039_prioritized_arbiter_log__parametric__prioritized_arbiter_enc.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/040_full_arbiter__parametric__full_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/041_ltl2dba__parametric__ltl2dba_R.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/042_ltl2dba__parametric__ltl2dba_C2_unreal.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/043_ltl2dba__parametric__ltl2dba_theta.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/044_ltl2dba__parametric__ltl2dba_C2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/045_ltl2dba__non_parametric_from_acacia__ltl2dba04.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/046_ltl2dba__non_parametric_from_acacia__ltl2dba16.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/047_ltl2dba__non_parametric_from_acacia__ltl2dba14.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/048_ltl2dba__non_parametric_from_acacia__ltl2dba11.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/049_ltl2dba__non_parametric_from_acacia__ltl2dba09.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/050_ltl2dba__non_parametric_from_acacia__ltl2dba10.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/051_ltl2dba__non_parametric_from_acacia__ltl2dba21.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/052_ltl2dba__non_parametric_from_acacia__ltl2dba26.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/053_ltl2dba__non_parametric_from_acacia__ltl2dba15.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/054_ltl2dba__non_parametric_from_acacia__ltl2dba25.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/055_ltl2dba__non_parametric_from_acacia__ltl2dba20.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/056_ltl2dba__non_parametric_from_acacia__ltl2dba18.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/057_ltl2dba__non_parametric_from_acacia__ltl2dba17.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/058_ltl2dba__non_parametric_from_acacia__ltl2dba08.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/059_full_arbiter_unreal__parametric__full_arbiter_unreal1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/060_full_arbiter_unreal__parametric__full_arbiter_unreal2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/061_simple_arbiter_log__parametric__simple_arbiter_enc.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/062_simple_arbiter_unreal__parametric__simple_arbiter_unreal1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/063_simple_arbiter_unreal__parametric__simple_arbiter_unreal2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/064_round_robin_arbiter__parametric__round_robin_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/065_ltl2dpa__ltl2dpa02.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/066_ltl2dpa__ltl2dpa01.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/067_ltl2dpa__ltl2dpa15.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/068_ltl2dpa__ltl2dpa24.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/069_ltl2dpa__ltl2dpa09.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/070_ltl2dpa__ltl2dpa19.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/071_ltl2dpa__ltl2dpa10.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/072_ltl2dpa__ltl2dpa13.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/073_ltl2dpa__ltl2dpa14.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/074_ltl2dpa__ltl2dpa11.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/075_ltl2dpa__ltl2dpa12.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/076_ltl2dpa__ltl2dpa23.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/077_ltl2dpa__ltl2dpa22.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/078_ltl2dpa__ltl2dpa03.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/079_ltl2dpa__ltl2dpa05.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/080_ltl2dpa__ltl2dpa07.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/081_arbiters_zoo__parametric__rw_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/082_arbiters_zoo__parametric__arbiter_on_inpchange.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/083_arbiters_zoo__parametric__arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/084_arbiters_zoo__parametric__arbiter_with_cancel.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/085_arbiters_zoo__parametric__abcg_arbiter.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/086_tsl_smart_home_jarvis__extracted-benchmarks__tmp_13cfc6f2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/087_tsl_smart_home_jarvis__extracted-benchmarks__Lights2Min_9cbf2546.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/088_tsl_smart_home_jarvis__extracted-benchmarks__test8_88f351a6.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/089_tsl_smart_home_jarvis__extracted-benchmarks__test5_6cbc6174.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/090_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_c2b9e44d__Demo1_c2b9e44d_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/091_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_c2b9e44d__Demo1_c2b9e44d_5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/092_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_c2b9e44d__Demo1_c2b9e44d_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/093_tsl_smart_home_jarvis__extracted-benchmarks__test6_0f5381e9.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/094_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_2c5b09da.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/095_tsl_smart_home_jarvis__extracted-benchmarks__Morning_88c5c1c3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/096_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_aeb1d897.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/097_tsl_smart_home_jarvis__extracted-benchmarks__LampController_974f4a68.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/098_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_2c5b09da__Morning2s_2c5b09da_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/099_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_2c5b09da__Morning2s_2c5b09da_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/100_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_70523fbe.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/101_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_63831f8c.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/102_tsl_smart_home_jarvis__extracted-benchmarks__AllHeating_d6376bf9.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/103_tsl_smart_home_jarvis__extracted-benchmarks__Heating_974f4a68.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/104_tsl_smart_home_jarvis__extracted-benchmarks__FelixSpecFixed3.core_b209ff21.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/105_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_f1477cc5__Lights2_f1477cc5_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/106_tsl_smart_home_jarvis__extracted-benchmarks__Morning_f2774e0b.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/107_tsl_smart_home_jarvis__extracted-benchmarks__Morning_f1477cc5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/108_tsl_smart_home_jarvis__extracted-benchmarks__AlarmMin_efe2feaf.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/109_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_06e9cad4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/110_tsl_smart_home_jarvis__extracted-benchmarks__FelixSpecFixed4_3916ec59__FelixSpecFixed4_3916ec59_2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/111_tsl_smart_home_jarvis__extracted-benchmarks__Shades_974f4a68.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/112_tsl_smart_home_jarvis__extracted-benchmarks__PlugController_fa4d4ce3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/113_tsl_smart_home_jarvis__extracted-benchmarks__Full_f1477cc5__Full_f1477cc5_2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/114_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/115_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/116_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/117_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/118_tsl_smart_home_jarvis__extracted-benchmarks__CoffeMachine_974f4a68.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/119_tsl_smart_home_jarvis__extracted-benchmarks__Light_a50cadd7.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/120_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_42dc4fff__Morning2s_42dc4fff_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/121_tsl_smart_home_jarvis__extracted-benchmarks__Window2_aeb1d897.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/122_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_06e9cad4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/123_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_b209ff21.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/124_tsl_smart_home_jarvis__extracted-benchmarks__SingleContoller_d65ed84e.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/125_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_d65ed84e.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/126_tsl_smart_home_jarvis__extracted-benchmarks__Door_2d1010f8.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/127_tsl_smart_home_jarvis__extracted-benchmarks__tmp_13cfc6f2__tmp_13cfc6f2_2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/128_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_9cbf2546.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/129_tsl_smart_home_jarvis__extracted-benchmarks__Morning_9cac58d3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/130_tsl_smart_home_jarvis__extracted-benchmarks__FelixSpecFixed4GuaranteesOnly_88f351a6__FelixSpecFixed4GuaranteesOnly_88f351a6_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/131_tsl_smart_home_jarvis__extracted-benchmarks__test9_dd3a27e1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/132_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_f3987563.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/133_tsl_smart_home_jarvis__extracted-benchmarks__Light_d65ed84e.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/134_tsl_smart_home_jarvis__extracted-benchmarks__CoffeMachine_a50cadd7.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/135_tsl_smart_home_jarvis__extracted-benchmarks__Light_aeb1d897.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/136_tsl_smart_home_jarvis__extracted-benchmarks__test4_4b82b1f4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/137_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_f2774e0b.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/138_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_a5f99bc6.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/139_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_b02056d6.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/140_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_68c86764.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/141_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_9cbf2546__Morning2s_9cbf2546_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/142_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_2d1010f8.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/143_tsl_smart_home_jarvis__extracted-benchmarks__Core_fa4d4ce3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/144_tsl_smart_home_jarvis__extracted-benchmarks__Morning_c92eb242.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/145_tsl_smart_home_jarvis__extracted-benchmarks__Time_a50cadd7.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/146_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_06e9cad4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/147_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_06e9cad4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/148_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_d65ed84e__Demo1_d65ed84e_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/149_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_d65ed84e__Demo1_d65ed84e_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/150_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_d65ed84e__Demo1_d65ed84e_5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/151_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_0f5381e9.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/152_tsl_smart_home_jarvis__extracted-benchmarks__test4_4b82b1f4__test4_4b82b1f4_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/153_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_f1477cc5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/154_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_9cac58d3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/155_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_2c5b09da.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/156_tsl_smart_home_jarvis__extracted-benchmarks__Warnlight_2d1010f8.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/157_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_63831f8c__Demo1_63831f8c_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/158_tsl_smart_home_jarvis__extracted-benchmarks__test7_2c5b09da.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/159_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_d6c5ac79.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/160_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_2c5b09da.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/161_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_2c5b09da__Demo1_2c5b09da_3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/162_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_2c5b09da__Demo1_2c5b09da_1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/163_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_2c5b09da__Demo1_2c5b09da_5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/164_tsl_smart_home_jarvis__extracted-benchmarks__MorningMin_d6c5ac79.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/165_tsl_smart_home_jarvis__scenario-creator__scenarios__Example.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/166_arbiters_s4__parametric__example10a.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/167_ltl_with_hints__parametric__simple_arbiter_with_hints.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/168_robot_grid__parametric__robot_grid.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/169_sweap__infinite-race-unequal-23.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/170_sweap__infinite-race-u4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/171_sweap__infinite-race-u21.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/172_sweap__infinite-race-u2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/173_sweap__infinite-race-u17.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/174_sweap__infinite-race-u13.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/175_sweap__reversible-lane-u0.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/176_sweap__reversible-lane-u1.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/177_sweap__infinite-race-u20.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/178_sweap__infinite-race-u8.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/179_sweap__GF-G-contradiction4.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/180_sweap__infinite-race-u10.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/181_sweap__infinite-race-u24.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/182_sweap__F-G-contradiction-18.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/183_sweap__infinite-race-u18.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/184_sweap__infinite-race-u7.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/185_sweap__infinite-race-unequal-1-real.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/186_sweap__infinite-race-u3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/187_sweap__infinite-race-u14.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/188_sweap__infinite-race-u6.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/189_sweap__infinite-race-u15.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/190_sweap__F-G-contradiction-16.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/191_sweap__F-G-contradiction-17.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/192_sweap__infinite-race-u19.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/193_sweap__reversible-lane-u-unreal.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/194_sweap__infinite-race-unequal-24.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/195_sweap__GF-G-contradiction3.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/196_sweap__GF-G-contradiction5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/197_sweap__infinite-race-unequal-21.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/198_sweap__infinite-race-u16.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/199_sweap__infinite-race-u5.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/200_sweap__infinite-race-u11.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/201_sweap__infinite-race-u25.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/202_sweap__infinite-race-unequal-22.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/203_sweap__infinite-race-u23.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/204_sweap__infinite-race-u22.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/205_sweap__infinite-race-u9.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/206_sweap__infinite-race-u12.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/207_load_balancer__parametric__load_balancer.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/208_load_balancer_unreal__parametric__load_balancer_unreal2.hoa
+execute;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/209_load_balancer_unreal__parametric__load_balancer_unreal1.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/002_simple_arbiter__parametric__simple_arbiter.hoa;0;states: 10;;0.07
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/003_gui_glue_code_synthesis__01.hoa;0;states: 26;;3.1
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/001_full_arbiter_log__parametric__full_arbiter_enc.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/004_gui_glue_code_synthesis__05.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/005_gui_glue_code_synthesis__03.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/006_gui_glue_code_synthesis__06.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/007_gui_glue_code_synthesis__02.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/008_gui_glue_code_synthesis__07.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/009_amba__amba__parametric__amba_case_study_unreal.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/010_amba__amba__parametric__amba_case_study.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/013_collector__parametric__collector_v2.hoa;0;states: 117;;3.19
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/015_prioritized_arbiter_unreal__parametric__prioritized_arbiter_unreal1.hoa;0;states: 100;;2.63
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/016_prioritized_arbiter_unreal__parametric__prioritized_arbiter_unreal2.hoa;0;states: 100;;2.62
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/014_collector__parametric__collector_v3.hoa;0;states: 114;;24.15
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/018_lift__parametric__lift_unary_enc.hoa;0;states: 82;;38.35
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/019_lift__parametric__lift.hoa;0;states: 55;;8.04
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/017_lift__parametric__lift_gr1.hoa;0;states: 111;;84.74
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/021_tsl_paper__EscalatorSmart.hoa;0;states: 56;;6.71
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/012_amba__amba_decomposed__amba_decomposed_tburst4.hoa;0;states: 80;;112.75
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/011_amba__amba_decomposed__parametric__amba_decomposed_arbiter.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/024_tsl_paper__SliderDefault.hoa;0;states: 74;;4.23
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/020_lift__parametric__lift_gr1-.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/026_round_robin_arbiter_unreal__parametric__round_robin_arbiter_unreal2.hoa;0;states: 67;;2.23
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/027_round_robin_arbiter_unreal__parametric__round_robin_arbiter_unreal1.hoa;0;states: 67;;2.14
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/022_tsl_paper__Sensor.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/029_lily__lilydemo16.hoa;0;states: 116;;1.08
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/023_tsl_paper__SliderScored.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/030_lily__lilydemo17.hoa;0;states: 299;;12.33
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/032_lily__lilydemo22.hoa;0;states: 39;;0.77
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/031_lily__lilydemo20.hoa;0;states: 74;;4.72
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/034_lily__lilydemo19.hoa;0;states: 39;;0.21
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/035_lily__lilydemo09.hoa;0;states: 16;;0.07
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/036_lily__lilydemo14.hoa;0;states: 83;;1.32
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/037_lily__lilydemo15.hoa;0;states: 25;;0.09
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/038_prioritized_arbiter__parametric__prioritized_arbiter.hoa;0;states: 54;;1.52
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/025_tsl_paper__SliderDelayed.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/040_full_arbiter__parametric__full_arbiter.hoa;0;states: 35;;0.11
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/041_ltl2dba__parametric__ltl2dba_R.hoa;0;states: 49;;0.22
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/028_generalized_buffer__parametric__generalized_buffer.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/043_ltl2dba__parametric__ltl2dba_theta.hoa;0;states: 70;;2.71
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/044_ltl2dba__parametric__ltl2dba_C2.hoa;0;states: 28;;0.16
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/045_ltl2dba__non_parametric_from_acacia__ltl2dba04.hoa;0;states: 21;;0.17
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/046_ltl2dba__non_parametric_from_acacia__ltl2dba16.hoa;0;states: 23;;0.12
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/047_ltl2dba__non_parametric_from_acacia__ltl2dba14.hoa;0;states: 20;;0.18
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/048_ltl2dba__non_parametric_from_acacia__ltl2dba11.hoa;0;states: 15;;0.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/049_ltl2dba__non_parametric_from_acacia__ltl2dba09.hoa;0;states: 15;;0.11
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/050_ltl2dba__non_parametric_from_acacia__ltl2dba10.hoa;0;states: 13;;0.08
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/051_ltl2dba__non_parametric_from_acacia__ltl2dba21.hoa;0;states: 261;;4.23
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/052_ltl2dba__non_parametric_from_acacia__ltl2dba26.hoa;0;states: 18;;0.14
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/053_ltl2dba__non_parametric_from_acacia__ltl2dba15.hoa;0;states: 15;;0.07
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/054_ltl2dba__non_parametric_from_acacia__ltl2dba25.hoa;0;states: 23;;0.23
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/055_ltl2dba__non_parametric_from_acacia__ltl2dba20.hoa;0;states: 40;;0.87
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/056_ltl2dba__non_parametric_from_acacia__ltl2dba18.hoa;0;states: 35;;0.31
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/057_ltl2dba__non_parametric_from_acacia__ltl2dba17.hoa;0;states: 82;;0.6
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/033_lily__lilydemo18.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/059_full_arbiter_unreal__parametric__full_arbiter_unreal1.hoa;0;states: 53;;0.12
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/060_full_arbiter_unreal__parametric__full_arbiter_unreal2.hoa;0;states: 216;;1.92
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/039_prioritized_arbiter_log__parametric__prioritized_arbiter_enc.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/062_simple_arbiter_unreal__parametric__simple_arbiter_unreal1.hoa;0;states: 19;;0.08
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/063_simple_arbiter_unreal__parametric__simple_arbiter_unreal2.hoa;0;states: 19;;0.08
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/042_ltl2dba__parametric__ltl2dba_C2_unreal.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/065_ltl2dpa__ltl2dpa02.hoa;0;states: 15;;0.1
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/066_ltl2dpa__ltl2dpa01.hoa;0;states: 26;;0.17
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/067_ltl2dpa__ltl2dpa15.hoa;0;states: 46;;0.26
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/068_ltl2dpa__ltl2dpa24.hoa;0;states: 76;;1.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/069_ltl2dpa__ltl2dpa09.hoa;0;states: 15;;0.17
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/070_ltl2dpa__ltl2dpa19.hoa;0;states: 108;;4.03
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/071_ltl2dpa__ltl2dpa10.hoa;0;states: 271;;10.42
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/072_ltl2dpa__ltl2dpa13.hoa;0;states: 250;;4.57
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/073_ltl2dpa__ltl2dpa14.hoa;0;states: 26;;0.18
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/074_ltl2dpa__ltl2dpa11.hoa;0;states: 30;;0.5
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/075_ltl2dpa__ltl2dpa12.hoa;0;states: 384;;27.73
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/076_ltl2dpa__ltl2dpa23.hoa;0;states: 76;;1.26
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/058_ltl2dba__non_parametric_from_acacia__ltl2dba08.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/061_simple_arbiter_log__parametric__simple_arbiter_enc.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/079_ltl2dpa__ltl2dpa05.hoa;0;states: 17;;0.15
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/080_ltl2dpa__ltl2dpa07.hoa;0;states: 15;;0.26
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/081_arbiters_zoo__parametric__rw_arbiter.hoa;0;states: 45;;0.22
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/082_arbiters_zoo__parametric__arbiter_on_inpchange.hoa;0;states: 22;;0.1
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/083_arbiters_zoo__parametric__arbiter.hoa;0;states: 11;;0.06
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/084_arbiters_zoo__parametric__arbiter_with_cancel.hoa;0;states: 11;;0.09
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/085_arbiters_zoo__parametric__abcg_arbiter.hoa;0;states: 53;;0.26
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/064_round_robin_arbiter__parametric__round_robin_arbiter.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/077_ltl2dpa__ltl2dpa22.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/088_tsl_smart_home_jarvis__extracted-benchmarks__test8_88f351a6.hoa;0;states: 19;;5.71
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/089_tsl_smart_home_jarvis__extracted-benchmarks__test5_6cbc6174.hoa;0;states: 17;;1.7
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/078_ltl2dpa__ltl2dpa03.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/086_tsl_smart_home_jarvis__extracted-benchmarks__tmp_13cfc6f2.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/087_tsl_smart_home_jarvis__extracted-benchmarks__Lights2Min_9cbf2546.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/093_tsl_smart_home_jarvis__extracted-benchmarks__test6_0f5381e9.hoa;0;states: 18;;7.34
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/090_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_c2b9e44d__Demo1_c2b9e44d_3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/091_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_c2b9e44d__Demo1_c2b9e44d_5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/092_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_c2b9e44d__Demo1_c2b9e44d_1.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/094_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_2c5b09da.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/095_tsl_smart_home_jarvis__extracted-benchmarks__Morning_88c5c1c3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/096_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_aeb1d897.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/097_tsl_smart_home_jarvis__extracted-benchmarks__LampController_974f4a68.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/098_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_2c5b09da__Morning2s_2c5b09da_1.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/099_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_2c5b09da__Morning2s_2c5b09da_3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/100_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_70523fbe.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/101_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_63831f8c.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/102_tsl_smart_home_jarvis__extracted-benchmarks__AllHeating_d6376bf9.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/103_tsl_smart_home_jarvis__extracted-benchmarks__Heating_974f4a68.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/104_tsl_smart_home_jarvis__extracted-benchmarks__FelixSpecFixed3.core_b209ff21.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/105_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_f1477cc5__Lights2_f1477cc5_1.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/106_tsl_smart_home_jarvis__extracted-benchmarks__Morning_f2774e0b.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/107_tsl_smart_home_jarvis__extracted-benchmarks__Morning_f1477cc5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/108_tsl_smart_home_jarvis__extracted-benchmarks__AlarmMin_efe2feaf.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/109_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_06e9cad4.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/110_tsl_smart_home_jarvis__extracted-benchmarks__FelixSpecFixed4_3916ec59__FelixSpecFixed4_3916ec59_2.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/114_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_3.hoa;0;states: 23;;0.25
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/115_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_2.hoa;0;states: 55;;6.32
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/116_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_4.hoa;0;states: 24;;0.45
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/117_tsl_smart_home_jarvis__extracted-benchmarks__Assumptions_a50cadd7__Assumptions_a50cadd7_5.hoa;0;states: 23;;0.25
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/112_tsl_smart_home_jarvis__extracted-benchmarks__PlugController_fa4d4ce3.hoa;0;states: 69;;51.3
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/119_tsl_smart_home_jarvis__extracted-benchmarks__Light_a50cadd7.hoa;0;states: 18;;0.22
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/111_tsl_smart_home_jarvis__extracted-benchmarks__Shades_974f4a68.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/113_tsl_smart_home_jarvis__extracted-benchmarks__Full_f1477cc5__Full_f1477cc5_2.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/118_tsl_smart_home_jarvis__extracted-benchmarks__CoffeMachine_974f4a68.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/120_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_42dc4fff__Morning2s_42dc4fff_3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/121_tsl_smart_home_jarvis__extracted-benchmarks__Window2_aeb1d897.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/122_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_06e9cad4.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/123_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_b209ff21.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/124_tsl_smart_home_jarvis__extracted-benchmarks__SingleContoller_d65ed84e.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/126_tsl_smart_home_jarvis__extracted-benchmarks__Door_2d1010f8.hoa;0;states: 24;;28.25
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/125_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_d65ed84e.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/127_tsl_smart_home_jarvis__extracted-benchmarks__tmp_13cfc6f2__tmp_13cfc6f2_2.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/128_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_9cbf2546.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/129_tsl_smart_home_jarvis__extracted-benchmarks__Morning_9cac58d3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/130_tsl_smart_home_jarvis__extracted-benchmarks__FelixSpecFixed4GuaranteesOnly_88f351a6__FelixSpecFixed4GuaranteesOnly_88f351a6_1.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/134_tsl_smart_home_jarvis__extracted-benchmarks__CoffeMachine_a50cadd7.hoa;0;states: 14;;0.55
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/131_tsl_smart_home_jarvis__extracted-benchmarks__test9_dd3a27e1.hoa;0;states: 38;;74.24
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/136_tsl_smart_home_jarvis__extracted-benchmarks__test4_4b82b1f4.hoa;0;states: 6;;0.35
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/132_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_f3987563.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/133_tsl_smart_home_jarvis__extracted-benchmarks__Light_d65ed84e.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/135_tsl_smart_home_jarvis__extracted-benchmarks__Light_aeb1d897.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/137_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_f2774e0b.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/138_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_a5f99bc6.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/139_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_b02056d6.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/142_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_2d1010f8.hoa;0;states: 23;;7.11
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/140_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_68c86764.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/145_tsl_smart_home_jarvis__extracted-benchmarks__Time_a50cadd7.hoa;0;states: 16;;0.09
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/141_tsl_smart_home_jarvis__extracted-benchmarks__Morning2s_9cbf2546__Morning2s_9cbf2546_3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/143_tsl_smart_home_jarvis__extracted-benchmarks__Core_fa4d4ce3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/144_tsl_smart_home_jarvis__extracted-benchmarks__Morning_c92eb242.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/146_tsl_smart_home_jarvis__extracted-benchmarks__Alarm_06e9cad4.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/147_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_06e9cad4.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/148_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_d65ed84e__Demo1_d65ed84e_3.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/152_tsl_smart_home_jarvis__extracted-benchmarks__test4_4b82b1f4__test4_4b82b1f4_1.hoa;0;states: 6;;0.11
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/149_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_d65ed84e__Demo1_d65ed84e_1.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/150_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_d65ed84e__Demo1_d65ed84e_5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/151_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_0f5381e9.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/156_tsl_smart_home_jarvis__extracted-benchmarks__Warnlight_2d1010f8.hoa;0;states: 23;;15.97
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/153_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_f1477cc5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/154_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_9cac58d3.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/158_tsl_smart_home_jarvis__extracted-benchmarks__test7_2c5b09da.hoa;0;states: 29;;12.01
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/155_tsl_smart_home_jarvis__extracted-benchmarks__Lights2_2c5b09da.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/157_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_63831f8c__Demo1_63831f8c_1.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/159_tsl_smart_home_jarvis__extracted-benchmarks__AllLights_d6c5ac79.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/160_tsl_smart_home_jarvis__extracted-benchmarks__LightsTotal_2c5b09da.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/161_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_2c5b09da__Demo1_2c5b09da_3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/162_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_2c5b09da__Demo1_2c5b09da_1.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/166_arbiters_s4__parametric__example10a.hoa;0;states: 44;;0.06
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/163_tsl_smart_home_jarvis__extracted-benchmarks__Demo1_2c5b09da__Demo1_2c5b09da_5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/164_tsl_smart_home_jarvis__extracted-benchmarks__MorningMin_d6c5ac79.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/165_tsl_smart_home_jarvis__scenario-creator__scenarios__Example.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/167_ltl_with_hints__parametric__simple_arbiter_with_hints.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/168_robot_grid__parametric__robot_grid.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/169_sweap__infinite-race-unequal-23.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/170_sweap__infinite-race-u4.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/171_sweap__infinite-race-u21.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/172_sweap__infinite-race-u2.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/173_sweap__infinite-race-u17.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/174_sweap__infinite-race-u13.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/175_sweap__reversible-lane-u0.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/176_sweap__reversible-lane-u1.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/177_sweap__infinite-race-u20.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/178_sweap__infinite-race-u8.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/179_sweap__GF-G-contradiction4.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/180_sweap__infinite-race-u10.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/181_sweap__infinite-race-u24.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/182_sweap__F-G-contradiction-18.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/183_sweap__infinite-race-u18.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/184_sweap__infinite-race-u7.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/185_sweap__infinite-race-unequal-1-real.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/186_sweap__infinite-race-u3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/187_sweap__infinite-race-u14.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/188_sweap__infinite-race-u6.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/189_sweap__infinite-race-u15.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/190_sweap__F-G-contradiction-16.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/191_sweap__F-G-contradiction-17.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/192_sweap__infinite-race-u19.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/193_sweap__reversible-lane-u-unreal.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/194_sweap__infinite-race-unequal-24.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/195_sweap__GF-G-contradiction3.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/196_sweap__GF-G-contradiction5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/197_sweap__infinite-race-unequal-21.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/198_sweap__infinite-race-u16.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/199_sweap__infinite-race-u5.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/200_sweap__infinite-race-u11.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/201_sweap__infinite-race-u25.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/202_sweap__infinite-race-unequal-22.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/203_sweap__infinite-race-u23.hoa
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/207_load_balancer__parametric__load_balancer.hoa;0;states: 31;;1.32
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/208_load_balancer_unreal__parametric__load_balancer_unreal2.hoa;0;states: 39;;1.52
+finished;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/209_load_balancer_unreal__parametric__load_balancer_unreal1.hoa;0;states: 35;;1.29
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/204_sweap__infinite-race-u22.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/205_sweap__infinite-race-u9.hoa
+timeout;simco-fa98c5b;../automata/automata-benchmarks/omega/syntcomp-simco/hoa/206_sweap__infinite-race-u12.hoa
