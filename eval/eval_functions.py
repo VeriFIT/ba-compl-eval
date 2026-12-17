@@ -39,7 +39,8 @@ def count_unsupported_instances(benches, tools, timeout=120):
     The following error patterns are counted:
     - "Unsupported automaton type"
     - "cola requires Buchi condition on input"
-    
+    - "ValueError: Acceptance with 'Fin' not allowed" (SimCo)
+
     Args:
         benches (list): List of benchmark names to analyze
         tools (list): List of tool names to analyze
@@ -60,7 +61,10 @@ def count_unsupported_instances(benches, tools, timeout=120):
     # Define error patterns to search for
     error_patterns = [
         r"Unsupported automaton type",
-        r"cola requires Buchi condition on input"
+        r"cola requires Buchi condition on input",
+        # SimCo supports only Inf-based (generalized Buchi-like) acceptance;
+        # match the final exception line only, not the traceback source line
+        r"ValueError: Acceptance with 'Fin' not allowed"
     ]
     
     # Compile patterns for efficient searching

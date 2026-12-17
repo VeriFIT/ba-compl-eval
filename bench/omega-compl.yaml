@@ -81,3 +81,16 @@ kofola-det-check:
 
 owl:
   cmd: ../bin/owl-wrap.sh $1
+
+# SimCo (https://github.com/DavidDokoupil/SimCo), configurations of the LPAR'26 paper
+simco:
+  cmd: ../bin/simco-wrap.sh $1 --jump --merge --postprocess
+
+simco-check:
+  cmd: ../bin/simco-wrap.sh $1 --jump --merge --postprocess --check
+
+simco-degen:
+  cmd: ../bin/simco-wrap.sh $1 --degen --merge --postprocess
+
+simco-degen-check:
+  cmd: ../bin/simco-wrap.sh $1 --degen --merge --postprocess --check

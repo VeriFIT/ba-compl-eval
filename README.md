@@ -53,7 +53,8 @@ cp ch.unifr.goal.complement.zip <GOAL_LOCATION>/plugins
 
 ### Spot
 
-We compile Spot and copy the file `autfilt` and the required libraries into the `bin/` directory
+We compile Spot and copy the file `autfilt` and the required libraries into the `bin/` directory.
+The installer script configures Spot with `--enable-max-accsets=128`.
 
 ```
 cd bin/
@@ -69,6 +70,13 @@ export LD_LIBRARY_PATH=$HOME/ba-compl-eval/bin        # or the correct path
 ```
 
 macOS note: you may need a Homebrew Bison (`brew install bison`) and set `$BISON`.
+
+Alternatively, use the helper installer (macOS-friendly):
+
+```
+./scripts/install_tools.sh spot
+```
+This builds Spot with `--enable-max-accsets=128` and drops `autfilt` plus libs into `bin/`.
 
 ### Seminator 2 (depends on Spot)
 

@@ -58,8 +58,19 @@ process_tasks() {
 			sed -i "s/$tool_name;/$tool_name-$version;/g" $path_to_file
 		fi
 		git_message="$tool_name-$version on $benchmark_name"
-		mv $path_to_file "${path_to_file//$tool_name/$tool_name-$version}"
-		path_to_file="${path_to_file//$tool_name/$tool_name-$version}"
+		# Replace only the last occurrence of tool_name in the path (typically the filename)
+		# Compute prefix up to the last occurrence and suffix after it, then insert -$version
+		old_path="$path_to_file"
+		if [[ "$old_path" == *"$tool_name"* ]]; then
+			prefix="${old_path%$tool_name*}"
+			suffix="${old_path##*${tool_name}}"
+			new_path="${prefix}${tool_name}-$version${suffix}"
+			mv "$old_path" "$new_path"
+			path_to_file="$new_path"
+		else
+			# Fallback: no occurrence found, keep as is
+			path_to_file="$old_path"
+		fi
 	fi
 
 	git add $path_to_file
