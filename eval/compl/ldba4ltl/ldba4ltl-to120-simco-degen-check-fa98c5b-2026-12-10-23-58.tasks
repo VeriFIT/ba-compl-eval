@@ -1,0 +1,36 @@
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp10.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp11.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp12.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp13.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp14.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp15.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp16.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp17.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp18.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp1.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp2.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp3.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp4.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp5.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp6.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp7.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp8.hoa
+execute;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp9.hoa
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp10.hoa;0;states: 58###check: True;;0.87
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp11.hoa;0;states: 501###check: True;;28.06
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp13.hoa
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp12.hoa
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp16.hoa;0;states: 4###check: True;;0.07
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp17.hoa;0;states: 3###check: True;;0.1
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp18.hoa;0;states: 3###check: True;;0.06
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp1.hoa;0;states: 6###check: True;;0.08
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp14.hoa
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp2.hoa;0;states: 62###check: True;;1.92
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp5.hoa;0;states: 164###check: True;;6.11
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp15.hoa
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp7.hoa;0;states: 6###check: True;;0.08
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp8.hoa;0;states: 8###check: True;;0.07
+finished;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp9.hoa;0;states: 10###check: True;;0.08
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp3.hoa
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp4.hoa
+timeout;simco-degen-check-fa98c5b;../automata/automata-benchmarks/omega/ldba4ltl/hoa/exp6.hoa
